@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tazeg · طازج — Supermarket ordering system</title>
+<meta name="description" content="Tazeg (طازج) is a supermarket ordering system: an Android app and web storefront for customers, and a full store panel for owners and staff. React, Node/Express, PostgreSQL, Android (Capacitor).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Cairo:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d3b2a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23eaf5ee'%3E%D8%B7%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark">ط</span>
+    <span class="brand-txt">TAZEG<em>طازج</em></span>
+  </a>
+  <nav class="nav-links">
+    <a href="#app">App</a>
+    <a href="#panel">Panel</a>
+    <a href="#system">System</a>
+  </nav>
+  <a class="nav-cta" href="https://tazeg.vercel.app/app/" target="_blank" rel="noopener">LIVE APP ↗</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker"><span></span> FULL PRODUCT · DESIGN &amp; BUILD · 2026</div>
+      <h1>
+        <span class="h1-ar">طازج</span>
+        <span class="h1-en">TAZEG</span>
+      </h1>
+      <p class="lede">A supermarket ordering system built as a real product, not a mockup: an Android app and a web storefront for customers, and a complete control panel for the store owner and staff — orders, catalog, offers, coupons, drivers, invoices and reports.</p>
+      <div class="chips">
+        <span>React</span><span>Node / Express</span><span>PostgreSQL</span><span>Android · Capacitor</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://tazeg.vercel.app/app/" target="_blank" rel="noopener">CUSTOMER APP <b>↗</b></a>
+        <a class="btn ghost" href="https://tazeg.vercel.app/admin/" target="_blank" rel="noopener">STORE PANEL <b>↗</b></a>
+      </div>
+      <div class="meta"><span>El Mahalla El Kubra · Egypt</span><i>•</i><span>Arabic RTL</span><i>•</i><span>Live since Dec 2026</span></div>
+    </div>
+
+    <div class="hero-art">
+      <div class="halo"></div>
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <div class="phone hero-phone">
+        <div class="phone-notch"></div>
+        <img src="assets/phone-home.webp" width="390" height="844" alt="Tazeg customer app home screen">
+      </div>
+      <div class="float-tag t1"><b>03</b><small>ROLES</small></div>
+      <div class="float-tag t2"><b>RTL</b><small>ARABIC UI</small></div>
+      <div class="float-tag t3"><b>APK</b><small>ANDROID</small></div>
+    </div>
+  </section>
+
+  <div class="strip"><div>ORDER · TRACK · DELIVER · REPORT · ORDER · TRACK · DELIVER · REPORT ·</div></div>
+
+  <section class="showcase-wrap">
+    <div class="view-head">
+      <div class="view-head-txt">
+        <h2>ONE PRODUCT, <em>TWO SIDES.</em></h2>
+        <p>The customer app on the phone, the store panel on the web. Switch between the two views below.</p>
+      </div>
+      <div class="seg" role="tablist" aria-label="View switch">
+        <button class="seg-btn active" data-view="app" role="tab" aria-selected="true"><span>01</span> PHONE VIEW</button>
+        <button class="seg-btn" data-view="panel" role="tab" aria-selected="false"><span>02</span> WEB VIEW</button>
+      </div>
+    </div>
+
+    <!-- PHONE VIEW -->
+    <div id="app" class="view active" data-view-panel="app">
+      <div class="view-caption"><b>CUSTOMER APP</b><span>Android · Capacitor build, same screens on the web app</span></div>
+      <div class="phones">
+        <figure class="phone-card">
+          <div class="phone tilt-a"><div class="phone-notch"></div><img src="assets/phone-home.webp" width="390" height="844" alt="Home screen with offers and categories" loading="lazy"></div>
+          <figcaption><b>HOME</b><span>Offers, categories, today's deals</span></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone tilt-b"><div class="phone-notch"></div><img src="assets/phone-categories.webp" width="390" height="844" alt="Categories screen" loading="lazy"></div>
+          <figcaption><b>CATEGORIES</b><span>Eight departments, Arabic RTL</span></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone tilt-c"><div class="phone-notch"></div><img src="assets/phone-products.webp" width="390" height="844" alt="Product list with prices and stock" loading="lazy"></div>
+          <figcaption><b>PRODUCTS</b><span>Prices by kilo, unit or offer</span></figcaption>
+        </figure>
+        <figure class="phone-card">
+          <div class="phone tilt-d"><div class="phone-notch"></div><img src="assets/phone-cart.webp" width="390" height="844" alt="Cart with items and total" loading="lazy"></div>
+          <figcaption><b>CART</b><span>Any quantity, delivery total</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- WEB VIEW -->
+    <div id="panel" class="view" data-view-panel="panel">
+      <div class="view-caption"><b>STORE PANEL</b><span>Owner and staff, desktop layout, Arabic RTL</span></div>
+      <div class="window big">
+        <div class="window-bar">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="url">tazeg.vercel.app/admin</div>
+          <div class="window-tag">ORDERS</div>
+        </div>
+        <img src="assets/web-orders.webp" width="1280" height="720" alt="Store panel orders screen with statuses, totals and delivery state" loading="lazy">
+      </div>
+      <div class="window-row">
+        <div class="window">
+          <div class="window-bar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="url">/admin · products</div>
+          </div>
+          <img src="assets/web-products.webp" width="1280" height="720" alt="Store panel products screen with prices, stock and offers" loading="lazy">
+        </div>
+        <div class="window">
+          <div class="window-bar">
+            <div class="dots"><i></i><i></i><i></i></div>
+            <div class="url">/admin · coupons</div>
+          </div>
+          <img src="assets/web-coupons.webp" width="1280" height="720" alt="Store panel coupons screen with discount codes and expiry" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <p class="real-note"><span></span> Real screenshots from the live product. Customer phone numbers are blurred in the panel shots.</p>
+  </section>
+
+  <section class="section" id="system">
+    <div class="section-number">03 / WHAT IS INSIDE</div>
+    <div class="section-head">
+      <h2>BUILT FOR <em>DAILY USE.</em></h2>
+      <p>Not a landing page with a cart icon. The store runs its whole day inside it: orders, catalog, offers, drivers, invoices and reports.</p>
+    </div>
+    <div class="feature-grid">
+      <article><span>01</span><h3>ROLES &amp; PERMISSIONS</h3><p>Owner, staff and delivery roles, each with its own screens. Owner manages admins, wipes the catalog and controls every setting.</p></article>
+      <article><span>02</span><h3>LOGIN &amp; OTP</h3><p>Phone and password, OTP on signup and password reset, escalating lockout after repeated failed attempts, role checks on every admin route.</p></article>
+      <article><span>03</span><h3>ORDERS &amp; DRIVERS</h3><p>Status flow from pending to delivered, a driver assigned before «on the way», and a ranking of who delivered most per day, week and month.</p></article>
+      <article><span>04</span><h3>DELIVERY BY PIN</h3><p>The customer drops a pin on a real street map; the delivery price is computed from that pin against the store's own price settings.</p></article>
+      <article><span>05</span><h3>INVOICES &amp; COUPONS</h3><p>Premium PDF invoices in A4 and 58/80&nbsp;mm receipt sizes, saved to the phone, plus coupon codes generated in bulk and printed as coupon cards.</p></article>
+      <article><span>06</span><h3>REPORTS &amp; BACKUP</h3><p>Sales reports by day, week, month or custom range, automatic weekly backups with manual backup and restore, and an audit trail of alerts.</p></article>
+    </div>
+  </section>
+
+  <section class="section stack-sec">
+    <div class="section-number">04 / SYSTEM</div>
+    <div class="section-head">
+      <h2>HOW IT <em>RUNS.</em></h2>
+      <p>One API, one database, two clients. Deployed and live, with the source kept private.</p>
+    </div>
+    <div class="pipeline">
+      <div class="node"><small>CLIENT</small><b>Customer app</b><span>React · Capacitor → Android APK</span></div>
+      <div class="link"></div>
+      <div class="node"><small>API</small><b>Node / Express</b><span>Auth · orders · catalog · uploads</span></div>
+      <div class="link"></div>
+      <div class="node"><small>DATA</small><b>PostgreSQL</b><span>Orders · users · stock · reports</span></div>
+      <div class="link"></div>
+      <div class="node"><small>CLIENT</small><b>Store panel</b><span>React web · desktop layout</span></div>
+    </div>
+    <div class="stack-row">
+      <span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Capacitor</span><span>Android</span><span>Arabic RTL</span><span>PDF invoices</span>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-main">
+      <div>
+        <div class="foot-brand">TAZEG <em>طازج</em></div>
+        <p>Designed and built by <b>Ahmed Abo Rashed</b>.<br>Full source stays private — this page is a design-only demo.</p>
+      </div>
+      <div class="foot-links">
+        <a href="https://tazeg.vercel.app/app/" target="_blank" rel="noopener">LIVE APP ↗</a>
+        <a href="https://tazeg.vercel.app/app/tazeg.apk" target="_blank" rel="noopener">DOWNLOAD APK ↗</a>
+        <a href="tel:+201020084862">01020084862</a>
+        <a href="https://wa.me/201020084862" target="_blank" rel="noopener">WHATSAPP ↗</a>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>AHMED ABO RASHED</span><span>REACT · NODE · POSTGRES · ANDROID</span><span>© 2026</span></div>
+  </footer>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
