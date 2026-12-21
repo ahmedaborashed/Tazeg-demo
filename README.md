@@ -5,7 +5,6 @@ and the web, and a full store panel for the owner and staff.
 
 - **Live product:** https://tazeg.vercel.app
 - **Customer app:** https://tazeg.vercel.app/app/
-- **Store panel:** https://tazeg.vercel.app/admin/
 - **Android build:** https://tazeg.vercel.app/app/tazeg.apk
 
 ## What this repo is
@@ -22,4 +21,4 @@ React · Node.js / Express · PostgreSQL · Android (Capacitor), Arabic RTL.
 
 ---
 
-Designed and built by **Ahmed Abo Rashed** · [01020084862](tel:+20102084862) · [WhatsApp](https://wa.me/201020084862)
+Designed and built by **ENG_Ahmed Abo Rashed** · [01020084862](tel:+20102084862) · [WhatsApp](https://wa.me/201020084862)
