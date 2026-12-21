@@ -226,7 +226,7 @@ h1{margin:18px 0 10px;line-height:.98}
 }
 .window-tag{font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:#4fbf85;border:1px solid rgba(79,191,133,.3);border-radius:6px;padding:4px 8px}
 .window img{width:100%;display:block}
-.window-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,28px)}
+.window-row{display:grid;grid-template-columns:1fr;gap:clamp(16px,2.4vw,28px)}
 .real-note{
   display:flex;align-items:center;gap:10px;margin-top:26px;font-family:var(--mono);font-size:10.5px;color:#5f7c6e;
 }
